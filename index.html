@@ -8,7 +8,7 @@
 <style>
 :root{--bg:#10120f;--panel:#191d18;--panel2:#20251f;--line:#30382e;--lime:#c7ff58;--muted:#a2ab9c;--white:#f5f7ef}
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% 0,#28331e 0,transparent 30%),var(--bg);color:var(--white);font:15px/1.5 Inter,system-ui,Segoe UI,Arial,sans-serif}button,input,textarea{font:inherit}button{cursor:pointer;border:0}header{height:76px;display:flex;align-items:center;justify-content:space-between;padding:0 5vw;border-bottom:1px solid #ffffff12;position:sticky;top:0;background:#10120feF;backdrop-filter:blur(16px);z-index:5}.brand{font-weight:900;font-size:22px;letter-spacing:-1px}.brand b{color:var(--lime)}.nav{display:flex;gap:24px;color:var(--muted)}.nav a{color:inherit;text-decoration:none}.actions{display:flex;gap:10px}.btn{padding:11px 17px;border-radius:12px;background:var(--panel2);color:var(--white);border:1px solid var(--line);font-weight:700}.btn.primary{background:var(--lime);color:#14170f;border-color:var(--lime)}.btn:hover{filter:brightness(1.1);transform:translateY(-1px)}main{max-width:1200px;margin:auto;padding:50px 24px 80px}.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:34px;align-items:center;margin-bottom:38px}.eyebrow{color:var(--lime);font-weight:800;letter-spacing:2px;font-size:11px;text-transform:uppercase}.hero h1{font-size:clamp(38px,6vw,68px);line-height:.99;letter-spacing:-3px;margin:14px 0}.hero h1 span{color:var(--lime)}.hero p{color:var(--muted);font-size:17px;max-width:540px}.hero-art{min-height:280px;border:1px solid var(--line);border-radius:26px;background:linear-gradient(145deg,#29331e,#171c16);display:grid;place-items:center;position:relative;overflow:hidden}.orb{width:220px;height:220px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#efffb5,#c7ff58 35%,#6d9631 70%);box-shadow:0 0 80px #c7ff5840;display:grid;place-items:center;font-size:105px;transform:rotate(-12deg)}.float{position:absolute;background:#151a13;border:1px solid #536044;border-radius:14px;padding:10px 14px;font-weight:800}.f1{top:22px;left:20px}.f2{bottom:24px;right:20px}.tabs{display:flex;gap:8px;margin:20px 0}.tab{padding:10px 16px;border-radius:12px;color:var(--muted);background:transparent;border:1px solid transparent}.tab.active{background:var(--panel);border-color:var(--line);color:var(--lime)}.workspace{display:grid;grid-template-columns:1.1fr .9fr;gap:18px}.panel{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:22px}.panel h2{margin:0 0 5px;font-size:20px}.sub{color:var(--muted);font-size:13px;margin:0 0 18px}.preview{min-height:350px;border-radius:16px;background:linear-gradient(145deg,#e3b44f,#bc623e);display:flex;align-items:center;justify-content:center;text-align:center;padding:30px;position:relative;overflow:hidden}.preview .meme-text{font-weight:1000;font-size:clamp(26px,4vw,46px);line-height:1.05;text-transform:uppercase;color:white;text-shadow:3px 4px 0 #171717, -1px -1px 0 #171717,1px -1px 0 #171717,-1px 1px 0 #171717;max-width:95%;white-space:pre-wrap}.controls{display:grid;gap:12px}.field label{display:block;color:var(--muted);font-size:12px;margin-bottom:6px}.field input,.field textarea,.field select{width:100%;border-radius:10px;border:1px solid var(--line);background:#11150f;color:var(--white);padding:11px 12px;outline:none}.field textarea{min-height:70px;resize:vertical}.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}.template-row,.sticker-grid{display:flex;gap:9px;flex-wrap:wrap}.template{font-size:25px;padding:9px 12px;border:1px solid var(--line);border-radius:12px;background:#11150f}.sticker-grid button{font-size:32px;background:#11150f;border:1px solid var(--line);border-radius:14px;width:62px;height:62px}.sticker-grid button:hover,.template:hover{border-color:var(--lime)}.section{margin-top:18px}.section-title{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.muted{color:var(--muted)}.feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:20px}.feature{padding:17px;border:1px solid var(--line);background:var(--panel);border-radius:16px}.feature strong{display:block;margin:7px 0}.feature p{font-size:12px;color:var(--muted);margin:0}.chatbox{height:245px;overflow:auto;background:#11150f;border:1px solid var(--line);border-radius:14px;padding:12px;margin-bottom:10px}.bubble{max-width:85%;padding:10px 12px;border-radius:12px;margin:8px 0;background:#252d21}.bubble.me{margin-left:auto;background:#d5ff83;color:#17200d}.chat-send{display:flex;gap:8px}.chat-send input{flex:1;min-width:0;background:#11150f;border:1px solid var(--line);border-radius:10px;padding:11px;color:white}.hidden{display:none!important}footer{border-top:1px solid #ffffff12;padding:24px;text-align:center;color:var(--muted);font-size:12px}.modal{position:fixed;inset:0;background:#000b;display:grid;place-items:center;padding:20px;z-index:10}.modal-card{width:min(420px,100%);background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:24px}.modal-card h2{margin-top:0}.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--lime);color:#17200d;padding:11px 18px;border-radius:12px;font-weight:800;z-index:20;display:none}
-@media(max-width:800px){header{padding:0 18px}.nav{display:none}main{padding:30px 16px 60px}.hero{grid-template-columns:1fr}.hero-art{min-height:230px}.workspace{grid-template-columns:1fr}.feature-grid{grid-template-columns:1fr 1fr}.actions .btn:not(.primary){display:none}}
+.sound-preview{width:min(100%,420px);aspect-ratio:1;background:#11150f;border:1px solid var(--line);border-radius:18px;display:grid;place-items:center;overflow:hidden;margin:12px auto}.sound-preview canvas{width:100%;height:100%;object-fit:contain}.sound-tools{display:grid;gap:12px}.notice{background:#252d21;border:1px solid #46543b;border-radius:12px;padding:12px;color:#dce8d0;font-size:13px}.sound-actions{display:flex;gap:8px;flex-wrap:wrap}.field input[type=file]{padding:9px}.recording{color:#ff8c80;font-weight:800}@media(max-width:800px){header{padding:0 18px}.nav{display:none}main{padding:30px 16px 60px}.hero{grid-template-columns:1fr}.hero-art{min-height:230px}.workspace{grid-template-columns:1fr}.feature-grid{grid-template-columns:1fr 1fr}.actions .btn:not(.primary){display:none}}
 @media(max-width:440px){.feature-grid{grid-template-columns:1fr 1fr}.panel{padding:16px}.two{grid-template-columns:1fr}}
 </style>
 </head>
@@ -16,13 +16,33 @@
 <header><div class="brand">memea<b>.</b></div><nav class="nav"><a href="#crear">Crear</a><a href="#stickers">Stickers</a><a href="#agente">MemeBot IA</a></nav><div class="actions"><button class="btn" onclick="openModal('login')">Iniciar sesión</button><button class="btn primary" onclick="openModal('registro')">Crear cuenta</button></div></header>
 <main>
 <section class="hero"><div><div class="eyebrow">Tu creatividad, en modo viral</div><h1>Memes que hablan.<br><span>Stickers que pegan.</span></h1><p>Crea memes, arma stickers y genera audio para compartir por WhatsApp. Todo desde una sola herramienta, directamente en tu navegador.</p><button class="btn primary" onclick="document.querySelector('#crear').scrollIntoView({behavior:'smooth'})">Empezar a crear ↗</button></div><div class="hero-art"><div class="float f1">✦ MEME LAB</div><div class="orb">😂</div><div class="float f2">Audio + stickers</div></div></section>
-<div class="tabs"><button class="tab active" data-tab="memes">🎨 Generador de memes</button><button class="tab" data-tab="stickers">✨ Stickers</button><button class="tab" data-tab="audio">🔊 Audio</button><button class="tab" data-tab="agente">🤖 MemeBot IA</button></div>
+<div class="tabs"><button class="tab active" data-tab="memes">🎨 Generador de memes</button><button class="tab" data-tab="stickers">✨ Stickers</button><button class="tab" data-tab="audio">🔊 Audio</button><button class="tab" data-tab="sound">🎧 Sound Sticker</button><button class="tab" data-tab="agente">🤖 MemeBot IA</button></div>
 <section id="crear" class="workspace">
 <div class="panel" id="memePanel"><h2>Editor de memes</h2><p class="sub">Elige una plantilla y personaliza el texto.</p><div class="preview" id="preview"><div class="meme-text" id="memeText">CUANDO DICES<br>“UN MEME MÁS”</div></div><div class="section"><div class="section-title"><strong>Plantillas rápidas</strong><span class="muted">Toca para cambiar</span></div><div class="template-row"><button class="template" data-emoji="😂" data-bg="linear-gradient(145deg,#e3b44f,#bc623e)">😂</button><button class="template" data-emoji="🐱" data-bg="linear-gradient(145deg,#647b9e,#273b5b)">🐱</button><button class="template" data-emoji="🔥" data-bg="linear-gradient(145deg,#f18b48,#a62e24)">🔥</button><button class="template" data-emoji="💀" data-bg="linear-gradient(145deg,#a2a2a2,#343434)">💀</button><button class="template" data-emoji="🚀" data-bg="linear-gradient(145deg,#6b70cf,#292b69)">🚀</button></div></div></div>
 <div class="panel"><h2>Personaliza tu creación</h2><p class="sub">Tu meme, tus reglas.</p><div class="controls"><div class="field"><label>Texto superior / principal</label><textarea id="topText">CUANDO DICES</textarea></div><div class="field"><label>Texto inferior</label><input id="bottomText" value="“UN MEME MÁS”"></div><div class="two"><div class="field"><label>Tamaño de texto</label><input id="fontSize" type="range" min="20" max="60" value="42"></div><div class="field"><label>Color de fondo</label><input id="bgColor" type="color" value="#c78b3d"></div></div><button class="btn primary" id="downloadMeme">⬇ Descargar meme PNG</button><span class="muted" style="font-size:12px">La descarga se genera localmente, sin subir tus imágenes.</span></div></div>
 </section>
 <section id="stickers" class="panel section hidden"><h2>Fábrica de stickers</h2><p class="sub">Selecciona un emoji para crear un sticker PNG con fondo transparente.</p><div class="sticker-grid" id="stickerGrid"><button>😂</button><button>🥹</button><button>🔥</button><button>💀</button><button>😍</button><button>🤡</button><button>🐸</button><button>✨</button><button>😭</button><button>🫶</button><button>😎</button><button>🤌</button></div><div class="section"><button class="btn primary" id="downloadSticker">⬇ Descargar sticker seleccionado</button> <span class="muted" id="selectedSticker">Seleccionado: 😂</span></div></section>
 <section id="audio" class="panel section hidden"><h2>Generador de audio</h2><p class="sub">Convierte tu frase en voz usando la síntesis de voz disponible en tu navegador.</p><div class="field"><label>Escribe lo que quieres que diga</label><textarea id="audioText">¡Este meme está demasiado bueno para no compartirlo!</textarea></div><div class="two section"><div class="field"><label>Voz</label><select id="voiceSelect"><option value="">Voz predeterminada</option></select></div><div class="field"><label>Velocidad</label><input type="range" id="rate" min=".6" max="1.5" step=".1" value="1"></div></div><div class="section"><button class="btn primary" id="speak">▶ Escuchar audio</button> <button class="btn" id="stopSpeak">■ Detener</button></div><p class="muted" style="font-size:12px">Nota: la disponibilidad de voces depende del navegador y del sistema operativo.</p></section>
+<section id="sound" class="panel section hidden">
+<h2>🎧 Creador de Sound Stickers</h2>
+<p class="sub">Combina una imagen con tu voz o un audio y exporta un video cuadrado para continuar el proceso en WhatsApp.</p>
+<div class="workspace">
+<div>
+<div class="sound-preview"><canvas id="soundCanvas" width="512" height="512"></canvas></div>
+<div class="sound-actions"><button class="btn" id="previewSound">▶ Vista previa</button><button class="btn" id="stopSound">■ Detener</button></div>
+</div>
+<div class="sound-tools">
+<div class="field"><label>Foto, GIF o vídeo</label><input type="file" id="soundImage" accept="image/*,video/mp4,video/quicktime,video/webm"></div><div class="muted" style="font-size:12px">Puedes usar JPG, PNG, GIF o un vídeo MP4/MOV. Si subes un vídeo, Memea tomará sus imágenes y, si no eliges otro audio, intentará conservar su sonido.</div>
+<div class="field"><label>Texto o emoji del sticker</label><input id="soundCaption" value="😂" maxlength="80"></div>
+<div class="field"><label>Sube un audio (MP3, WAV, M4A, etc.)</label><input type="file" id="soundAudio" accept="audio/*"></div>
+<div class="sound-actions"><button class="btn" id="recordVoice">🎙 Grabar mi voz</button><button class="btn" id="stopRecord" disabled>■ Finalizar grabación</button></div>
+<div class="muted" id="recordStatus" style="font-size:12px">También puedes grabar directamente con el micrófono.</div>
+<div class="field"><label>Duración del video</label><select id="soundDuration"><option value="5">5 segundos (recomendado)</option><option value="8">8 segundos</option><option value="10">10 segundos</option></select></div>
+<button class="btn primary" id="exportSound">⬇ Crear sticker con audio</button><button class="btn" id="shareSound" disabled>📲 Compartir / abrir WhatsApp</button><div class="muted" id="shareStatus" style="font-size:12px">Primero crea tu archivo para habilitar compartir.</div>
+<div class="notice"><strong>Cómo llevarlo a WhatsApp:</strong> crea el archivo y pulsa “Compartir / abrir WhatsApp”. En móviles compatibles se abrirá el menú de compartir para enviarlo a WhatsApp o guardarlo. Después, dentro de WhatsApp, abre Stickers → Crear, elige el vídeo y toca el botón de sonido si aparece. La disponibilidad depende de tu cuenta y versión de WhatsApp.</div>
+</div>
+</div>
+</section>
 <section id="agente" class="panel section hidden"><h2>🤖 MemeBot IA</h2><p class="sub">Tu copiloto creativo para encontrar la frase perfecta.</p><div class="chatbox" id="chatbox"><div class="bubble">¡Hey! Soy MemeBot. Cuéntame la situación y te propongo una idea de meme 😎</div></div><div class="chat-send"><input id="chatInput" placeholder="Ej. cuando llega el lunes..."><button class="btn primary" id="sendChat">Enviar</button></div><p class="muted" style="font-size:12px;margin-top:10px">Demo local: respuestas predefinidas. Para IA real, conecta un servicio de modelos desde un backend seguro.</p></section>
 <section class="feature-grid"><div class="feature">🧠<strong>IA creativa</strong><p>Asistente para ideas y textos virales.</p></div><div class="feature">🎙️<strong>Interfaz por voz</strong><p>Escucha tus frases con voz del navegador.</p></div><div class="feature">📱<strong>Mobile first</strong><p>Diseño adaptable a móvil, tablet y escritorio.</p></div><div class="feature">🪄<strong>Experiencias 3D</strong><p>Base visual preparada para ampliar con RA/RV.</p></div></section>
 <section class="panel section" style="display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap"><div><h2>Desbloquea Memea Pro</h2><p class="sub" style="margin:5px 0 0">Más plantillas, packs exclusivos y herramientas avanzadas.</p></div><button class="btn primary" onclick="openModal('pro')">Ver plan Pro</button></section>
@@ -42,11 +62,88 @@ $('#downloadSticker').onclick=()=>canvasDownload('sticker',selectedSticker);
 function loadVoices(){let vs=speechSynthesis.getVoices();$('#voiceSelect').innerHTML='<option value="">Voz predeterminada</option>';vs.forEach((v,i)=>{let o=document.createElement('option');o.value=i;o.textContent=v.name+' ('+v.lang+')';$('#voiceSelect').appendChild(o)})}if('speechSynthesis'in window){loadVoices();speechSynthesis.onvoiceschanged=loadVoices}
 $('#speak').onclick=()=>{if(!('speechSynthesis'in window)){toast('Tu navegador no admite síntesis de voz');return}speechSynthesis.cancel();let u=new SpeechSynthesisUtterance($('#audioText').value);let v=speechSynthesis.getVoices()[$('#voiceSelect').value];if(v)u.voice=v;u.rate=Number($('#rate').value);speechSynthesis.speak(u)};
 $('#stopSpeak').onclick=()=>speechSynthesis.cancel();
-document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('active',x===t));['memePanel','#stickers','#audio','#agente'].forEach((id,i)=>{let el=document.querySelector(id.startsWith('#')?id:'#'+id);if(el)el.classList.toggle('hidden',i!==['memes','stickers','audio','agente'].indexOf(t.dataset.tab))});if(t.dataset.tab==='memes')$('#memePanel').classList.remove('hidden')});
+document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('active',x===t));const ids={memes:'#memePanel',stickers:'#stickers',audio:'#audio',sound:'#sound',agente:'#agente'};Object.entries(ids).forEach(([k,id])=>$(id).classList.toggle('hidden',k!==t.dataset.tab));});
 function botReply(q){let replies=['JAJA, eso pide un meme con texto: “Yo intentando tener mi vida bajo control”.','Idea: imagen de alguien corriendo + “Cuando dices que ya vas saliendo, pero sigues en pijama”.','Caption sugerido: “No estoy procrastinando, estoy cargando inspiración”.','Sticker recomendado: 😂🔥 y un audio dramático para el momento.'];return replies[Math.floor(Math.random()*replies.length)]}
 function send(){let q=$('#chatInput').value.trim();if(!q)return;let box=$('#chatbox');let me=document.createElement('div');me.className='bubble me';me.textContent=q;box.appendChild(me);let ans=document.createElement('div');ans.className='bubble';ans.textContent=botReply(q);box.appendChild(ans);$('#chatInput').value='';box.scrollTop=box.scrollHeight}
 $('#sendChat').onclick=send;$('#chatInput').addEventListener('keydown',e=>{if(e.key==='Enter')send()});
-function openModal(type){let content=$('#modalContent');if(type==='pro')content.innerHTML='<h2>✨ Memea Pro</h2><p class="muted">Plan de demostración · S/ 19.90 al mes</p><p>Incluye packs premium, más plantillas y exportaciones avanzadas.</p><button class="btn primary" onclick="toast(\\'Pasarela de pago pendiente de conectar\\');closeModal()">Continuar al pago</button>';else content.innerHTML='<h2>'+(type==='login'?'Bienvenido de vuelta':'Crea tu cuenta')+'</h2><div class="field"><label>Correo electrónico</label><input type="email" placeholder="tu@correo.com"></div><div class="field section"><label>Contraseña</label><input type="password" placeholder="••••••••"></div><button class="btn primary section" onclick="toast(\\'Autenticación demo: conecta Supabase para habilitarla\\');closeModal()">Continuar</button><p class="muted" style="font-size:12px">Este formulario es visual. No envía ni almacena datos.</p>';$('#modal').classList.remove('hidden')}
+
+// Sound Sticker builder: photo/GIF/video + optional uploaded or recorded audio.
+let soundImage=null, soundVideo=null, soundAudioUrl=null, micRecorder=null, micChunks=[], lastSoundBlob=null, lastSoundFile=null;
+const soundCanvas=$('#soundCanvas'), soundCtx=soundCanvas.getContext('2d');
+function drawSoundFrame(t=0){
+ const w=512,h=512; soundCtx.clearRect(0,0,w,h);
+ const g=soundCtx.createLinearGradient(0,0,w,h);g.addColorStop(0,'#d5ff83');g.addColorStop(1,'#4c6b32');soundCtx.fillStyle=g;soundCtx.fillRect(0,0,w,h);
+ let media=soundVideo||soundImage;
+ if(media){
+  const mw=media.videoWidth||media.naturalWidth||512,mh=media.videoHeight||media.naturalHeight||512;
+  const scale=Math.max(w/mw,h/mh),iw=mw*scale,ih=mh*scale;
+  try{soundCtx.drawImage(media,(w-iw)/2,(h-ih)/2,iw,ih);soundCtx.fillStyle='#0005';soundCtx.fillRect(0,0,w,h);}catch(e){}
+ }
+ const cap=$('#soundCaption').value.trim();
+ if(!media){soundCtx.font='190px system-ui,Apple Color Emoji,Segoe UI Emoji';soundCtx.textAlign='center';soundCtx.textBaseline='middle';soundCtx.fillText(cap||'😂',256,245);}
+ if(cap){soundCtx.font='bold 36px system-ui';soundCtx.textAlign='center';soundCtx.textBaseline='middle';soundCtx.lineWidth=7;soundCtx.strokeStyle='#111';soundCtx.fillStyle='#fff';soundCtx.strokeText(cap,256,450,470);soundCtx.fillText(cap,256,450,470);}
+ soundCtx.fillStyle='#10150dcc';soundCtx.beginPath();soundCtx.roundRect(205,28,102,48,24);soundCtx.fill();soundCtx.fillStyle='#d5ff83';
+ for(let i=0;i<5;i++){let bh=8+Math.abs(Math.sin(t*9+i))*22;soundCtx.fillRect(226+i*14,52-bh/2,5,bh);}
+}
+drawSoundFrame();
+$('#soundCaption').addEventListener('input',()=>drawSoundFrame());
+$('#soundImage').addEventListener('change',e=>{
+ const f=e.target.files[0];if(!f)return;
+ soundImage=null;soundVideo=null;
+ if(f.type.startsWith('video/')){
+  const v=document.createElement('video');v.src=URL.createObjectURL(f);v.muted=true;v.playsInline=true;v.loop=true;v.onloadeddata=()=>{soundVideo=v;drawSoundFrame();};v.onerror=()=>toast('No se pudo abrir ese vídeo.');
+ }else{
+  const url=URL.createObjectURL(f),im=new Image();im.onload=()=>{soundImage=im;drawSoundFrame();URL.revokeObjectURL(url)};im.onerror=()=>toast('No se pudo abrir esa imagen.');im.src=url;
+ }
+});
+function setSoundAudio(file){if(!file)return;if(soundAudioUrl)URL.revokeObjectURL(soundAudioUrl);soundAudioUrl=URL.createObjectURL(file);$('#recordStatus').textContent='Audio listo: '+file.name;}
+$('#soundAudio').addEventListener('change',e=>{const f=e.target.files[0];if(f)setSoundAudio(f);});
+$('#recordVoice').onclick=async()=>{
+ try{const stream=await navigator.mediaDevices.getUserMedia({audio:true});micChunks=[];micRecorder=new MediaRecorder(stream);micRecorder.ondataavailable=e=>{if(e.data.size)micChunks.push(e.data)};micRecorder.onstop=()=>{const blob=new Blob(micChunks,{type:micRecorder.mimeType||'audio/webm'});setSoundAudio(new File([blob],'voz-grabada.webm',{type:blob.type}));stream.getTracks().forEach(t=>t.stop());};micRecorder.start();$('#recordVoice').disabled=true;$('#stopRecord').disabled=false;$('#recordStatus').innerHTML='<span class="recording">● Grabando…</span>';
+ }catch(err){toast('No se pudo acceder al micrófono. Revisa los permisos del navegador.');}
+};
+$('#stopRecord').onclick=()=>{if(micRecorder&&micRecorder.state!=='inactive'){micRecorder.stop();$('#recordVoice').disabled=false;$('#stopRecord').disabled=true;}};
+let previewAudio=null;
+$('#previewSound').onclick=()=>{if(!soundAudioUrl){toast('Sube o graba un audio, o usa un vídeo con sonido');return;}if(previewAudio){previewAudio.pause();previewAudio.currentTime=0;}previewAudio=new Audio(soundAudioUrl);previewAudio.play().catch(()=>toast('No se pudo reproducir el audio'));};
+$('#stopSound').onclick=()=>{if(previewAudio){previewAudio.pause();previewAudio.currentTime=0;}};
+function shareLastSound(){
+ if(!lastSoundFile){toast('Primero crea el archivo');return;}
+ if(navigator.canShare&&navigator.canShare({files:[lastSoundFile]})&&navigator.share){
+  navigator.share({files:[lastSoundFile],title:'Mi Sound Sticker',text:'Mi sticker creado con Memea Studio'}).then(()=>$('#shareStatus').textContent='Se abrió el menú para compartir. Elige WhatsApp.').catch(()=>{});
+ }else{
+  const a=document.createElement('a');a.href=URL.createObjectURL(lastSoundBlob);a.download=lastSoundFile.name;a.click();
+  $('#shareStatus').textContent='Archivo descargado. Ábrelo desde la galería/Archivos y usa Compartir → WhatsApp; después crea el sticker dentro de WhatsApp.';
+ }
+}
+$('#shareSound').onclick=shareLastSound;
+$('#exportSound').onclick=async()=>{
+ const chosenAudio=soundAudioUrl;
+ if(!chosenAudio&&!soundVideo){toast('Sube/graba un audio o elige un vídeo que tenga sonido');return;}
+ const duration=Math.min(Number($('#soundDuration').value),10);
+ const stream=soundCanvas.captureStream(25);let audio=null,ac=null;
+ try{
+  if(chosenAudio){audio=new Audio(chosenAudio);audio.preload='auto';await new Promise((resolve,reject)=>{audio.onloadedmetadata=resolve;audio.onerror=()=>reject(new Error('audio'));audio.load();});}
+  else if(soundVideo){audio=soundVideo;audio.muted=false;audio.currentTime=0;}
+  ac=new AudioContext();const source=ac.createMediaElementSource(audio),dest=ac.createMediaStreamDestination();source.connect(dest);dest.stream.getAudioTracks().forEach(t=>stream.addTrack(t));
+ }catch(e){toast('No se pudo preparar el audio. Prueba con MP3, M4A o WAV.');return;}
+ const types=['video/mp4;codecs=avc1.42E01E,mp4a.40.2','video/mp4','video/webm;codecs=vp9,opus','video/webm;codecs=vp8,opus','video/webm'];
+ const mime=types.find(t=>MediaRecorder.isTypeSupported(t));if(!mime){toast('Este navegador no admite exportar vídeo con audio. Prueba Chrome o Edge actualizado.');return;}
+ const chunks=[];let recorder;try{recorder=new MediaRecorder(stream,{mimeType:mime});}catch(e){toast('No se pudo iniciar la exportación.');return;}
+ recorder.ondataavailable=e=>{if(e.data.size)chunks.push(e.data)};
+ recorder.onstop=()=>{
+  lastSoundBlob=new Blob(chunks,{type:mime});const ext=mime.includes('mp4')?'mp4':'webm';
+  lastSoundFile=new File([lastSoundBlob],'memea-sound-sticker.'+ext,{type:mime});
+  $('#shareSound').disabled=false;$('#shareStatus').textContent='Listo: '+ext.toUpperCase()+'. Pulsa “Compartir / abrir WhatsApp”.';
+  stream.getTracks().forEach(t=>t.stop());if(ac)ac.close();if(soundVideo)soundVideo.pause();
+  toast('Sticker audiovisual preparado.');
+ };
+ if(soundVideo){soundVideo.muted=false;soundVideo.currentTime=0;await soundVideo.play().catch(()=>{});}
+ else {audio.currentTime=0;await ac.resume();await audio.play().catch(()=>{});}
+ recorder.start();const start=performance.now();
+ const animate=now=>{const elapsed=(now-start)/1000;drawSoundFrame(elapsed);if(elapsed<duration&&recorder.state==='recording')requestAnimationFrame(animate);else if(recorder.state==='recording'){audio.pause();recorder.stop();}};
+ requestAnimationFrame(animate);
+};
+function openModal(type){let content=$('#modalContent');if(type==='pro')content.innerHTML='<h2>✨ Memea Pro</h2><p class="muted">Plan de demostración · S/ 19.90 al mes</p><p>Incluye packs premium, más plantillas y exportaciones avanzadas.</p><button class="btn primary" onclick="toast(\'Pasarela de pago pendiente de conectar\');closeModal()">Continuar al pago</button>';else content.innerHTML='<h2>'+(type==='login'?'Bienvenido de vuelta':'Crea tu cuenta')+'</h2><div class="field"><label>Correo electrónico</label><input type="email" placeholder="tu@correo.com"></div><div class="field section"><label>Contraseña</label><input type="password" placeholder="••••••••"></div><button class="btn primary section" onclick="toast(\'Autenticación demo: conecta Supabase para habilitarla\');closeModal()">Continuar</button><p class="muted" style="font-size:12px">Este formulario es visual. No envía ni almacena datos.</p>';$('#modal').classList.remove('hidden')}
 function closeModal(){$('#modal').classList.add('hidden')}
 </script>
 </body></html>
